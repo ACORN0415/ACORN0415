@@ -36,7 +36,10 @@ working on ...
 |**External activities**| 2020.09 ~ 2020.12 	|  2020 IoT 스마트 메이커스 프로그램	| **SEOUL NATIONAL UNIVERSITY OF SCIENCE AND TECHNOLOGY** |
 |**External activities**| 2021.07 ~ 2021.12 	| Unity를 이용한 AR/VR 실습교육 | **Soongsil University** |
 |**:office: Employment**| 2021.09 ~ 2021.12	| **Front-end 인턴** 	| **CSLEE** |
-|**:office: Employment**| 2022.06.15 ~ 2024.01.26	| **개발** 	| **티맥스에듀** |
+|**:office: Employment**| 2022.06.15 ~ 2022.12.31	| 멀티캠퍼스 추천시스템 백업 	| **티맥스에듀** |
+|**:office: Employment**| 2023.02.15 ~ 2024.04.31	| Study 웹 페이지 Front-end 	| **티맥스에듀** |
+|**:office: Employment**| 2023.05.01 ~ 2023.12.31	| 멀티캠퍼스 추천시스템 MLops	| **티맥스에듀** |
+|**:office: Employment**| 2023.01.01 ~ 2024.01.26	| 지식 추적 연구 개발	| **티맥스에듀** |
 |**:mortar_board: Education**| 2024.03 ~  	| School of Computer Engineering HPCL 	| **Chungang University** |
 <br>
 
