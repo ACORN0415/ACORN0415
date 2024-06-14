@@ -37,7 +37,7 @@ working on ...
 |**External activities**| 2021.07 ~ 2021.12 	| Unity를 이용한 AR/VR 실습교육 | **Soongsil University** |
 |**:office: Employment**| 2021.09 ~ 2021.12	| **Front-end 인턴** 	| **CSLEE** |
 |**:office: Employment**| 2022.06.15 ~ 2024.01.26	| **개발** 	| **티맥스에듀** |
-|**Education**| 2024.03 ~  	| **School of Computer Engineering** 	| **Chungang University** |
+|**:mortar_board: Education**| 2024.03 ~  	| School of Computer Engineering HPCL 	| **Chungang University** |
 <br>
 
 ## :wrench: My Skill Set
