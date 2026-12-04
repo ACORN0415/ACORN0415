@@ -19,7 +19,7 @@ GIS 기반 관제 플랫폼을 개발합니다. 중앙대학교 고성능컴퓨�
 
 ### GPU 희소행렬 연산 최적화
 
-희소행렬의 구조·크기·희소도에 따라 CUDA SpMM 커널의 성능이 어떻게 달라지는지 비교했습니다. 행렬 특성에 따라 전처리 파라미터를 선택하고 행의 순서를 조정해 커널 성능을 개선했습니다. [관련 논문 보기](#주요-논문)
+희소행렬의 구조·크기·희소도에 따라 CUDA SpMM 커널의 성능이 어떻게 달라지는지 비교했습니다. 행렬 특성에 따라 전처리 파라미터를 선택하고 행의 순서를 조정해 커널 성능을 개선했습니다. [관련 논문 보기](#논문-및-학술-발표)
 
 `CUDA` · `Nsight` · `SpMM`
 
@@ -33,11 +33,22 @@ GCC GIMPLE/SSA를 바탕으로 C 코드의 연산을 128코어 FPGA 프로세서
 
 **영상 생성 모델의 KV 캐시 양자화.** 스트리밍 영상 생성에서 캐시를 저비트로 저장하는 방식이 메모리 사용량과 생성 품질에 어떤 영향을 주는지 실험하고 있습니다. 이전에는 혼합 정밀도와 양자화에 따른 모델의 정확도·메모리·실행 시간을 비교했습니다.
 
-## 주요 논문
+## 논문 및 학술 발표
 
-- **2026 · 석사 학위논문** — 정적 공간형 MIMD 아키텍처를 위한 GCC 플러그인 기반 컴파일러 구현
-- **2026 · ICTC** — Adaptive Parameter Selection and Residue Reordering for Row-Decomposed GPU SpMM
-- **2025 · ICTC** — A Comparative Performance Analysis of SpMM Kernels based on Sparse Matrix Characteristics
+| 연도 | 학회·구분 | 제목 |
+| --- | --- | --- |
+| 2026.08 | 석사 학위논문 | 정적 공간형 MIMD 아키텍처를 위한 GCC 플러그인 기반 컴파일러 구현 |
+| 2026 | ICTC · 투고 예정 | Adaptive Parameter Selection and Residue Reordering for Row-Decomposed GPU SpMM |
+| 2026 | 한국멀티미디어학회 춘계 | EOPPP 프로세서를 위한 GCC Plugin 기반 eFlow 코드 생성기 |
+| 2026 | JCCI | 고성능 컴퓨팅을 위한 차세대 MIMD 아키텍처: 128코어 EOPPP 프로토타입의 설계와 성능 분석 |
+| 2025 | ICTC | A Comparative Performance Analysis of SpMM Kernels based on Sparse Matrix Characteristics |
+| 2025 | ICOIN | Performance Analysis of Knowledge Tracing Models with Mixed Precision: A Comparative Study on Server and Raspberry Pi Environments |
+| 2024 | 한국통신학회 추계 | 혼합 정밀도 연산에서의 손실과 오류 수정 기법에 대한 연구 |
+| 2024 | 한국전자거래학회 추계 | 혼합 정밀도와 양자화를 활용한 객체 탐지 모델 성능 비교 연구 |
+| 2024 | ICTC | Comparative Analysis of Model Accuracy Using Mixed-precision Techniques at Various Levels of Sparsity |
+| 2024 | 한국전자거래학회 추계 | 대형 언어 모델에서 가지치기와 혼합 정밀도 기법을 활용한 성능 비교 연구 **(우수논문상)** |
+
+[GitHub Pages 학술 발표 목록](https://acorn0415.github.io/#pubs)
 
 ## 학력 및 경력
 
