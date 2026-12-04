@@ -1,21 +1,35 @@
-# 박준형 · Junhyeong Park
+<h1 align="center">박준형 · Junhyeong Park</h1>
 
-GIS 기반 관제 플랫폼을 개발하고 운영합니다. 중앙대학교 컴퓨터공학 석사 과정에서는 **GPU 연산 최적화**와 **컴파일러**를 연구했고, 요즘은 개인 연구로 **영상 생성 모델의 추론 메모리 최적화**를 실험하고 있습니다.
+<p align="center"><strong>Platform Engineering · GPU Computing · Compilers</strong></p>
+<p align="center">
+  <a href="https://github.com/ACORN0415?tab=repositories">GitHub 저장소</a> ·
+  <a href="https://solved.ac/profile/acorn0415">Baekjoon / solved.ac</a>
+</p>
 
-[GitHub](https://github.com/ACORN0415) · [백준 / solved.ac](https://solved.ac/profile/acorn0415)
+GIS 기반 관제 플랫폼을 개발하며 지도 화면, 시스템 연동, 배포와 운영 자동화를 다룹니다. 중앙대학교 고성능컴퓨팅연구실에서 GPU 커널과 병렬 프로세서용 컴파일러를 연구했고, 현재는 개인 연구로 영상 생성 모델의 추론 메모리를 줄이는 방법을 실험하고 있습니다.
 
-## 플랫폼 개발
+## 요즘 하는 일
 
-- **GIS·3D 지도** · 공간 데이터를 시각화하고 지도 화면의 사용성과 렌더링 성능을 개선합니다.
-- **시스템 연동·운영** · 관제 플랫폼과 외부 시스템을 연동하고, 배포 검증과 운영 점검을 자동화합니다.
+| 분야 | 작업 |
+| --- | --- |
+| **GIS · 3D 지도** | 공간 데이터를 지도에 표현하고, 지도 렌더링 성능과 운영 화면의 사용성을 개선합니다. |
+| **관제 플랫폼** | 지도·이벤트·알림을 연결하고, 외부 시스템 및 장비 연동을 개발합니다. |
+| **배포 · 운영** | CI/CD, 회귀 테스트, 배포 검증과 반복 점검을 자동화합니다. |
 
 ## 연구 및 프로젝트
 
-| 주제 | 한 일 |
+| 주제 | 내용 |
 | --- | --- |
-| **GPU 희소행렬 연산** | 행렬 특성에 따른 CUDA SpMM 커널 성능을 비교하고 전처리로 성능을 개선했습니다. |
-| **병렬 프로세서용 컴파일러** | 석사 연구로 128코어 FPGA 프로세서의 연산 배치와 코드 생성을 위한 GCC 플러그인을 구현했습니다. |
-| **영상 생성 모델 추론** | 스트리밍 영상 생성에서 저비트 KV 캐시가 메모리 사용량과 생성 품질에 미치는 영향을 실험하고 있습니다. |
+| **GPU 희소행렬 연산** | 행렬 구조에 따른 CUDA SpMM 커널 성능을 비교하고, 행렬 특성에 맞춘 전처리로 성능을 개선했습니다. |
+| **128코어 프로세서용 컴파일러** | GCC 플러그인에서 GIMPLE/SSA를 활용해 128코어 FPGA 프로세서용 연산 배치와 코드 생성을 구현했습니다. |
+| **저정밀도 모델 추론** | 혼합 정밀도와 양자화가 모델의 정확도·메모리·실행 시간에 미치는 영향을 비교했습니다. |
+| **영상 생성 모델의 KV 캐시 양자화** | 스트리밍 영상 생성에서 저비트 KV 캐시의 저장 방식이 메모리 사용량과 생성 품질에 미치는 영향을 실험하고 있습니다. |
+
+### 주요 논문
+
+- **2026 · 석사 학위논문** — 정적 공간형 MIMD 아키텍처를 위한 GCC 플러그인 기반 컴파일러 구현
+- **2026 · ICTC** — Adaptive Parameter Selection and Residue Reordering for Row-Decomposed GPU SpMM
+- **2025 · ICTC** — A Comparative Performance Analysis of SpMM Kernels based on Sparse Matrix Characteristics
 
 ## 학력 및 경력
 
@@ -29,8 +43,17 @@ GIS 기반 관제 플랫폼을 개발하고 운영합니다. 중앙대학교 컴
 | 2020.09 ~ 2020.12 | 서울과학기술대학교 · IoT 스마트 메이커스 프로그램 |
 | 2016.03 ~ 2022.02 | 숭실대학교 전자정보공학부 IT융합전공 · 전자전시회 31기 |
 
-## 기술
+## 기술 스택
 
-- **플랫폼** · Go, TypeScript, React, Angular, MapLibre
-- **연구** · Python, PyTorch, C/C++, CUDA, GCC
-- **운영** · Docker, Kubernetes, CI/CD
+| 분야 | 기술 |
+| --- | --- |
+| **웹 · GIS** | TypeScript · JavaScript · React · Angular · Vue.js · MapLibre · HTML · CSS |
+| **백엔드 · 데이터** | Go · Python · Spring · MySQL · MongoDB |
+| **GPU · 머신러닝** | C/C++ · CUDA · Nsight · GCC · PyTorch |
+| **MLOps · 운영** | Airflow · MLflow · Docker · Kubernetes · Linux · Nginx · Bash · Git · CI/CD |
+| **게임 · AR/VR** | Unity · C# |
+
+## GitHub 활동
+
+[![GitHub 활동](https://github-readme-stats.vercel.app/api?username=ACORN0415&show_icons=true&theme=transparent)](https://github.com/ACORN0415?tab=repositories)
+[![GitHub 언어 통계](https://github-readme-stats.vercel.app/api/top-langs/?username=ACORN0415&layout=compact&theme=transparent)](https://github.com/ACORN0415?tab=repositories)
