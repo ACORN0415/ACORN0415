@@ -38,7 +38,7 @@ GCC GIMPLE/SSA를 바탕으로 C 코드의 연산을 128코어 FPGA 프로세서
 | 연도 | 학회·구분 | 제목 |
 | --- | --- | --- |
 | 2026.08 | 석사 학위논문 | 정적 공간형 MIMD 아키텍처를 위한 GCC 플러그인 기반 컴파일러 구현 |
-| 2026 | ICTC · 투고 완료 | Adaptive Parameter Selection and Residue Reordering for Row-Decomposed GPU SpMM |
+| 2026 | ICTC | Adaptive Parameter Selection and Residue Reordering for Row-Decomposed GPU SpMM |
 | 2026 | 한국멀티미디어학회 춘계 | EOPPP 프로세서를 위한 GCC Plugin 기반 eFlow 코드 생성기 |
 | 2026 | JCCI | 고성능 컴퓨팅을 위한 차세대 MIMD 아키텍처: 128코어 EOPPP 프로토타입의 설계와 성능 분석 |
 | 2025 | ICTC | A Comparative Performance Analysis of SpMM Kernels based on Sparse Matrix Characteristics |
